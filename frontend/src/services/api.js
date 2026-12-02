@@ -18,7 +18,7 @@ async function request(endpoint, options = {}) {
   let response;
 
   try {
-    response = await fetch(`${API_BASE}/api${endpoint}`, {
+    response = await fetch(`${API_BASE}${endpoint}`, {
       ...options,
       headers,
       credentials: 'include',
